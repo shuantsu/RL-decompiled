@@ -1,0 +1,30 @@
+/* class_141bab118::vf1 @ 0x1404b2af0
+ * name: class_141bab118::vf1 (vtable); C name class_141bab118__vf1
+ * 9 bytes, 1 blocks, 3 instructions; found by Pointer (Medium confidence); state ok
+ * tail calls:
+ *   (through a pointer)
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * class: class_141bab118 (slot 1, introduced; also inherited by 4 classes)
+ * vtable slots:
+ *   slot 1 of 0x141bab118 vtable_141bab118 [code]
+ *   slot 1 of 0x141bad7a0 vtable_141bad7a0 [code]
+ *   slot 1 of 0x141c7a6d0 vtable_141c7a6d0 [code]
+ *   slot 1 of 0x141d55c68 vtable_141d55c68 [code]
+ *   slot 1 of 0x141d5ff78 vtable_141d5ff78 [code]
+ * interface:
+ *   signature: void class_141bab118__vf1(i64 a0@rcx)  [parameters likely, at least these (a tail call may also read rdx, r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141bab118; /* likely: a class, its layout is in types.h */
+
+// 0x1404b2af0 class_141bab118__vf1 (9 bytes)
+// likely: that there is no result (heuristic)
+void class_141bab118__vf1(struct class_141bab118 *this)
+{
+    uint64_t rdx; // = rdx at entry
+    uint64_t r8; // = r8 at entry
+    uint64_t r9; // = r9 at entry
+
+    this->vt->vf0__purecall(this, rdx, r8, r9) /* likely */; return;
+}

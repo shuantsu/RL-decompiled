@@ -1,0 +1,71 @@
+/* sub_141641260 @ 0x141641260
+ * 121 bytes, 10 blocks, 37 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x141641286 sub_1416413a0
+ * structure: 4 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * interface:
+ *   signature: i64@rax sub_141641260(i64 a0@rcx, i64 a1@rdx)  [parameters proven; result likely]
+ *   summary: reads {rcx, rdx}; writes {rax}; preserves {r11, xmm0, xmm1, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_141641260_1 { /* likely: the fields this function accesses */
+    uint32_t f0x0_32;
+    uint8_t _pad_0x4[12];
+    uint64_t f0x10_64; /* pointer */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141641260_1) == 24, "");
+
+struct s_141641260_32 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[32];
+    uint64_t f0x20_64; /* struct s_141641260_33 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141641260_32) == 40, "");
+
+struct s_141641260_33 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[40];
+    uint64_t f0x28_64; /* struct s_141641260_34 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141641260_33) == 48, "");
+
+struct s_141641260_34 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[40];
+    uint64_t f0x28_64; /* struct s_141641260_35 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141641260_34) == 48, "");
+
+struct s_141641260_35 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[472];
+    uint64_t f0x1d8_64;
+    uint64_t f0x1e0_64; /* pointer */
+    uint8_t _pad_0x1e8[144];
+    uint64_t f0x278_64; /* pointer */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141641260_35) == 640, "");
+
+// 0x141641260 sub_141641260 (121 bytes)
+// likely: the result (heuristic)
+void *sub_141641260(void *a1, struct s_141641260_1 *a2)
+{
+    struct s_141641260_32 *v1;
+    uint32_t v2;
+    uint64_t v3;
+    struct s_141641260_35 *v4;
+
+    v1 = *(ptr_u *)a1;
+    v2 = a2->f0x0_32 & 0x1f;
+    if (v2 == 0) {
+        v3 = *(uint64_u *)(*(uint64_u *)(*(uint64_u *)(v1->f0x20_64 + 40) + 40) + 632);
+    } else if (v2 == 8 || v2 == 9) {
+        v3 = a2->f0x10_64;
+    } else {
+        v3 = sub_1416413a0(*(uint64_u *)(*(uint64_u *)(v1->f0x20_64 + 40) + 40), a2);
+    }
+    if (v3 != 0) {
+        v4 = *(ptr_u *)(*(uint64_u *)(v1->f0x20_64 + 40) + 40);
+        if (v3 == v4->f0x1d8_64) {
+            return (void *)v4->f0x1e0_64;
+        }
+    }
+    return (void *)v3;
+}

@@ -1,0 +1,45 @@
+/* sub_141212f20 @ 0x141212f20
+ * source (likely, from 2 reporter calls): crypto\store\store_lib.c:856
+ * contains code of (likely; no name: none is this function's alone): OSSL_STORE_SEARCH_by_name (crypto\store\store_lib.c:856)
+ * 114 bytes, 3 blocks, 29 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x141212f27 __chkstk
+ *   0x141212f42 sub_1411e1a00
+ *   0x141212f4c sub_1411f1920
+ *   0x141212f64 sub_1411f1a40
+ *   0x141212f75 sub_1411f1b40
+ * structure: 1 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * strings:
+ *   0x141f84328 "crypto\\store\\store_lib.c"
+ *   0x141f84478 "OSSL_STORE_SEARCH_by_name"
+ * interface:
+ *   signature: i64@rax sub_141212f20(i64 a0@rcx)  [parameters at least these (a call without a summary may also read r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee]
+ *   summary: reads {rcx, r9, r10, r11, xmm0, xmm1, xmm2, xmm3, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_141212f20_16 { /* likely: the fields this function accesses */
+    uint32_t f0x0_32;
+    uint8_t _pad_0x4[4];
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_141212f20_16) == 16, "");
+
+// 0x141212f20 sub_141212f20 (114 bytes)
+// likely: the result (heuristic)
+struct s_141212f20_16 *sub_141212f20(uint64_t a1)
+{
+    struct s_141212f20_16 *v1;
+
+    __chkstk();
+    v1 = (struct s_141212f20_16 *)sub_1411e1a00(48);
+    if (v1 != NULL) {
+        v1->f0x0_32 = 1;
+        v1->f0x8_64 = a1;
+        return v1;
+    }
+    sub_1411f1920();
+    sub_1411f1a40("crypto\\store\\store_lib.c", 856, "OSSL_STORE_SEARCH_by_name");
+    sub_1411f1b40(44, 0xc0100, 0) /* likely */;
+    return NULL;
+}

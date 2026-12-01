@@ -1,0 +1,112 @@
+/* class_14209cbe0::vf19 @ 0x1418da970
+ * name: class_14209cbe0::vf19 (vtable); C name class_14209cbe0__vf19
+ * source (likely, from 1 reporter call): ..\..\Physics\src\NpWheelShape.cpp
+ * 428 bytes, 12 blocks, 107 instructions; found by UnwindHint (High confidence); state ok
+ * funclets: unwind sub_141a007fc
+ * calls:
+ *   0x1418da9b5 sub_141773460
+ *   0x1418da9d6 (indirect)
+ *   0x1418daa00 (indirect)
+ *   0x1418daa28 (indirect)
+ *   0x1418daa36 (indirect)
+ *   0x1418daa4d sub_1418154a0
+ *   0x1418daa58 (indirect)
+ *   0x1418daa6d (indirect)
+ *   0x1418daa91 (indirect)
+ *   0x1418daa9f (indirect)
+ *   0x1418daae0 sub_141748260
+ *   0x1418daaee sub_1417734d0
+ *   0x1418daaff __security_check_cookie
+ * structure: 6 ifs, 0 switches, 1 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private; P9 stack protector removed
+ * strings:
+ *   0x142075e60 "PhysicsSDK: %s: WriteLock is still acquired. Procedure call ..."
+ *   0x142089ff0 "Material"
+ *   0x14209ce28 "..\\..\\Physics\\src\\NpWheelShape.cpp"
+ *   0x14209cf38 "NpWheelShape::setMaterial"
+ * globals:
+ *   0x1425578c8 g_1425578c8 read 8
+ * class: class_14209cbe0 (slot 19, overrides _purecall) [likely]
+ * vtable slots:
+ *   slot 19 of 0x14209cbe0 vtable_14209cbe0 [code]
+ * interface:
+ *   signature: void class_14209cbe0__vf19(i64 a0@rcx, i16 a1@rdx)  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_14209cbe0; /* likely: a class, its layout is in types.h; fields used here: f0x20_64, f0x30_64, f0x38_64 */
+
+struct s_1418da970_32 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[32];
+    uint64_t f0x20_64; /* pointer */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1418da970_32) == 40, "");
+
+struct s_1418da970_33 { /* likely: the fields this function accesses */
+    uint64_t f0x0_64; /* pointer */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1418da970_33) == 8, "");
+
+// 0x1418da970 class_14209cbe0__vf19 (428 bytes)
+// likely: that there is no result (heuristic)
+void class_14209cbe0__vf19(struct class_14209cbe0 *this, uint16_t a2)
+{
+    void *v1, *v2, *v4, *v6, *v7, *v9;
+    struct s_1418da970_32 *v3;
+    struct s_1418da970_33 *v5;
+    uint32_t v8, v11;
+    uint64_t v10;
+    uint32_t local_98;
+    uint64_t local_90;
+    uint64_t local_88;
+    uint32_t local_78;
+    uint64_t local_70;
+    uint16_t local_68;
+
+    local_88 = 0xfffffffffffffffe;
+    local_90 = 0;
+    if ((uint8_t)sub_141773460(this->f0x20_64) == 0) {
+        if (*(uint64_u *)&g_1425578c8 == 0) {
+            __trap("bp");
+        }
+        sub_141748260(2, "..\\..\\Physics\\src\\NpWheelShape.cpp", 18, 0, "PhysicsSDK: %s: WriteLock is still acquired. Procedure call skipped to avoid a deadlock!", "NpWheelShape::setMaterial") /* likely */;
+        v1 = NULL;
+    } else {
+        v1 = (void *)this->f0x20_64;
+        local_90 = (uint64_t)v1;
+        v2 = (void *)this->f0x30_64;
+        VCALL(v2, 11)(v2, a2) /* likely */;
+        local_98 = a2;
+        v3 = *(ptr_u *)&g_1425578c8;
+        if (v3 == NULL) {
+            __trap("bp");
+        }
+        v4 = (void *)VCALL(&v3->f0x20_64, 6)((void *)v3 + 32) /* likely */;
+        VCALL(v4, 17)(v4, &local_98, this == NULL ? 0 : (uint64_t)this + 24, 0, "Material", 4) /* likely */;
+        v5 = (struct s_1418da970_33 *)this->f0x38_64;
+        v6 = (void *)VCALL(v5, 1)(v5) /* likely */;
+        sub_1418154a0(v6 + 168, this->f0x38_64, 2048);
+        v7 = *(ptr_u *)v6;
+        if ((uint32_t)VTCALL(v7, 171)(v6, v7, 2048) /* likely */ != 0) {
+            v8 = 0;
+            for (;;) {
+                v9 = (void *)this->f0x30_64;
+                v10 = VCALL(v9, 8)(v9) /* likely */;
+                local_78 = 125;
+                local_70 = v10;
+                local_68 = a2;
+                VCALL(v6, 172)(v6, &local_78, v8) /* likely */;
+                v11 = v8 + 1;
+                if (v11 != (uint32_t)VCALL(v6, 171)(v6) /* likely */) {
+                    v8 = v11;
+                } else {
+                    break;
+                }
+            }
+        }
+    }
+    if (v1 != NULL) {
+        sub_1417734d0(v1);
+    }
+    return;
+}

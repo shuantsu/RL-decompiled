@@ -1,0 +1,18 @@
+/* sub_1416dc150 @ 0x1416dc150
+ * 7 bytes, 1 blocks, 1 instructions; found by CallTarget (High confidence); state ok
+ * tail calls:
+ *   (through a pointer)
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * globals:
+ *   0x1423a8758 g_1423a8758 read 8
+ * interface:
+ *   signature: void sub_1416dc150(i64 a0@rcx (likely))  [parameters likely, at least these (a tail call may also read rdx, r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+// 0x1416dc150 sub_1416dc150 (7 bytes)
+// likely: that there is no result; parameter a1 (heuristic)
+void sub_1416dc150(uint64_t a1)
+{
+    ((fn_t)*(uint64_u *)&g_1423a8758)(a1) /* likely */; return;
+}

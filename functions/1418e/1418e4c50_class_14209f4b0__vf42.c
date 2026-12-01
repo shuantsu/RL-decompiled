@@ -1,0 +1,21 @@
+/* class_14209f4b0::vf42 @ 0x1418e4c50
+ * name: class_14209f4b0::vf42 (vtable); C name class_14209f4b0__vf42
+ * 9 bytes, 1 blocks, 3 instructions; found by Pointer (Medium confidence); state ok
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * class: class_14209f4b0 (slot 42, introduced)
+ * vtable slots:
+ *   slot 42 of 0x14209f4b0 vtable_14209f4b0 [code]
+ * interface:
+ *   signature: void class_14209f4b0__vf42(i64 a0@rcx, i64 a1@rdx)  [parameters proven; result proven]
+ *   summary: reads {rcx, rdx}; writes {}; preserves {rax, rcx, rdx, r8, r9, r10, r11, xmm0, xmm1, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_14209f4b0; /* likely: a class, its layout is in types.h; fields used here: f0x10_64, f0x30_64 */
+
+// 0x1418e4c50 class_14209f4b0__vf42 (9 bytes)
+void class_14209f4b0__vf42(struct class_14209f4b0 *this, uint64_t a2)
+{
+    this->f0x30_64 = a2;
+    this->f0x10_64 = a2;
+    return;
+}

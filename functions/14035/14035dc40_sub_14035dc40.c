@@ -1,0 +1,152 @@
+/* sub_14035dc40 @ 0x14035dc40
+ * 486 bytes, 16 blocks, 125 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x14035dc93 (indirect)
+ *   0x14035dce9 (indirect)
+ *   0x14035dd62 sub_140324c10
+ *   0x14035dd92 (indirect)
+ *   0x14035dda0 sub_14036efd0
+ *   0x14035ddb1 sub_14036efd0
+ *   0x14035ddd8 (indirect)
+ * structure: 8 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x1423b0da0 g_1423b0da0 read|write 8
+ *   0x1423b0dd0 g_1423b0dd0 read|write 8
+ *   0x1423b0dd8 g_1423b0dd8 write 8
+ *   0x1423de7b0 g_1423de7b0 read|addr|indexed 8
+ *   0x1423de9b8 g_1423de9b8 read 8
+ * interface:
+ *   signature: void sub_14035dc40(i64 a0@rcx, i64 a1@rdx, i64 a2@r8)  [parameters at least these (an indirect call may also read xmm0, xmm1, xmm2, xmm3); result likely, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, r8, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_14035dc40_2 { /* likely: the fields this function accesses */
+    uint64_t f0x0_64;
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14035dc40_2) == 16, "");
+
+struct s_14035dc40_1 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[32];
+    uint64_t f0x20_64;
+    uint64_t f0x28_64; /* struct s_14035dc40_32 * */
+    uint64_t f0x30_64; /* pointer */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14035dc40_1) == 56, "");
+
+struct s_14035dc40_32 { /* likely: the fields this function accesses */
+    union {
+        struct __attribute__((packed)) {
+            uint8_t f0x0_8;
+            uint8_t f0x1_8;
+            uint8_t f0x2_8;
+            uint8_t _pad_0x3[7];
+        };
+        struct __attribute__((packed)) {
+            uint16_t f0x0_16;
+            uint64_t f0x2_64; /* struct s_14035dc40_34 * */
+        };
+    };
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14035dc40_32) == 10, "");
+
+struct s_14035dc40_33 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[200];
+    uint64_t f0xc8_64; /* struct s_14036efd0_0 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14035dc40_33) == 208, "");
+
+struct s_14036efd0_0; /* likely: accessed elsewhere (types.h) */
+
+struct s_14036efd0_1; /* likely: accessed elsewhere (types.h) */
+
+struct s_14035dc40_34 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[152];
+    uint32_t f0x98_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14035dc40_34) == 156, "");
+
+// 0x14035dc40 sub_14035dc40 (486 bytes)
+// likely: that there is no result (heuristic)
+void sub_14035dc40(uint64_t a1, struct s_14035dc40_1 *a2, struct s_14035dc40_2 *a3)
+{
+    struct s_14035dc40_32 *v1, *v3, *v7, *v8, *v14, *v15;
+    uint64_t v2, v6, v13, v16;
+    struct s_14036efd0_0 *v4;
+    struct s_14036efd0_1 *v5;
+    struct s_14036efd0_1 *v9;
+    struct s_14035dc40_34 *v10;
+    void *v11, *v12;
+
+    *(uint64_u *)&g_1423b0da0 = 0;
+    *(uint64_u *)&g_1423b0dd8 = a1;
+    v1 = (struct s_14035dc40_32 *)a2->f0x28_64;
+    v2 = v1->f0x0_8;
+    a2->f0x28_64 = (uint64_t)&v1->f0x1_8;
+    ((fn_t)*(uint64_u *)(g_1423de7b0 + (v2 << 3)))(a1, a2, 0) /* likely */;
+    if (*(uint64_u *)&g_1423b0da0 != 0) {
+        if (*(uint64_u *)&g_1423b0dd0 != 0) {
+            v3 = (struct s_14035dc40_32 *)a2->f0x28_64;
+            a2->f0x28_64 = (uint64_t)&v3->f0x2_8;
+            v4 = *(ptr_u *)(*(uint64_u *)&g_1423b0da0 + 200);
+            v5 = *(ptr_u *)&g_1423b0dd0;
+            v6 = v3->f0x2_8;
+            a2->f0x28_64 = (uint64_t)v3 + 3;
+            ((fn_t)*(uint64_u *)(g_1423de7b0 + (v6 << 3)))(a1, a2, 0) /* likely */;
+            if (*(uint64_u *)&g_1423b0da0 == 0 || *(uint64_u *)&g_1423b0dd0 == 0) {
+                if (a3 == NULL) {
+                    v7 = (struct s_14035dc40_32 *)a2->f0x28_64;
+                    a2->f0x28_64 = (uint64_t)&v7->f0x2_8 + v7->f0x0_16;
+                    return;
+                }
+                a3->f0x0_64 = 0;
+                a3->f0x8_64 = 0;
+                v7 = (struct s_14035dc40_32 *)a2->f0x28_64;
+                a2->f0x28_64 = (uint64_t)&v7->f0x2_8 + v7->f0x0_16;
+                return;
+            }
+            v8 = (struct s_14035dc40_32 *)a2->f0x28_64;
+            a2->f0x28_64 = (uint64_t)&v8->f0x2_8;
+            v9 = *(ptr_u *)&g_1423b0dd0;
+            v10 = (struct s_14035dc40_34 *)v8->f0x2_64;
+            a2->f0x28_64 = (uint64_t)v8 + 10;
+            *(ptr_u *)&g_1423b0da0 = v10;
+            v11 = (void *)((int32_t)v10->f0x98_32 + a2->f0x30_64);
+            *(ptr_u *)&g_1423b0dd0 = v11;
+            *(uint64_u *)&g_1423b0dd8 = 0;
+            *(uint32_u *)(v11 + 8) = 0;
+            v12 = v11 + 12;
+            if (*(uint32_u *)v12 != 0) {
+                *(uint32_u *)v12 = 0;
+                v13 = *(uint64_u *)v11;
+                if (v13 != 0) {
+                    *(uint64_u *)v11 = sub_140324c10(v13, 0, 8) /* likely */;
+                }
+            }
+            v14 = (struct s_14035dc40_32 *)a2->f0x28_64;
+            a2->f0x28_64 = (uint64_t)&v14->f0x1_8;
+            if (v14->f0x1_8 == 65) {
+                a2->f0x28_64 = (uint64_t)&v14->f0x2_8;
+                ((fn_t)*(uint64_u *)&g_1423de9b8)(a2->f0x20_64, a2, 0) /* likely */;
+            }
+            sub_14036efd0(v4, v5, v11, v11);
+            sub_14036efd0(v4, v9, v11, v11);
+            v15 = (struct s_14035dc40_32 *)a2->f0x28_64;
+            v16 = v15->f0x0_8;
+            a2->f0x28_64 = (uint64_t)&v15->f0x1_8;
+            ((fn_t)*(uint64_u *)(g_1423de7b0 + (v16 << 3)))(a1, a2, a3) /* likely */;
+            return;
+        }
+    }
+    if (a3 == NULL) {
+        v7 = (struct s_14035dc40_32 *)a2->f0x28_64;
+        a2->f0x28_64 = (uint64_t)&v7->f0x2_8 + v7->f0x0_16;
+        return;
+    }
+    a3->f0x0_64 = 0;
+    a3->f0x8_64 = 0;
+    v7 = (struct s_14035dc40_32 *)a2->f0x28_64;
+    a2->f0x28_64 = (uint64_t)&v7->f0x2_8 + v7->f0x0_16;
+    return;
+}

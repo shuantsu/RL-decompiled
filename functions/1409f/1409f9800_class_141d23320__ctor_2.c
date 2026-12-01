@@ -1,0 +1,43 @@
+/* class_141d23320::class_141d23320 (2) @ 0x1409f9800
+ * name: class_141d23320::class_141d23320 (2) (vtable); C name class_141d23320__ctor_2
+ * 155 bytes, 1 blocks, 29 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1409f9809 class_141ba3ad8::class_141ba3ad8 (2)
+ *   0x1409f9815 sub_140437af0
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x141d23320 g_141d23320 stored
+ *   0x141d23388 g_141d23388 stored
+ * constructor candidate of class_141d23320 [likely: installs, returns-this, after-alloc]
+ * interface:
+ *   signature: i64@rax class_141d23320__ctor_2(i64 a0@rcx)  [parameters proven; result likely]
+ *   summary: reads {rcx}; writes {rax}; preserves {r8, r9, r10, r11, xmm0, xmm1, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141d23320; /* likely: a class, its layout is in types.h; fields used here: f0x28_64, f0x2c0_64, f0x2c8_64, f0x2d0_64, f0x2d8_64, f0x2e0_64, f0x2e8_64, f0x2f0_64, f0x2f8_64, f0x300_64, f0x308_64, f0x310_64, f0x318_64, f0x320_32, f0x324_16 */
+
+// 0x1409f9800 class_141d23320__ctor_2 (155 bytes)
+// likely: the result (heuristic)
+struct class_141d23320 *class_141d23320__ctor_2(struct class_141d23320 *this)
+{
+    class_141ba3ad8__ctor_2((struct class_141ba3ad8 *)this);
+    sub_140437af0((void *)this + 280);
+    this->vt = (void *)&g_141d23320;
+    this->f0x28_64 = (uint64_t)&g_141d23388;
+    this->f0x2c0_64 = 0;
+    this->f0x2c8_64 = 0;
+    this->f0x2d0_64 = 0;
+    this->f0x2d8_64 = 0;
+    this->f0x2e0_64 = 0;
+    this->f0x2e8_64 = 0;
+    this->f0x2f0_64 = 0;
+    this->f0x2f8_64 = 0;
+    this->f0x300_64 = 0;
+    this->f0x308_64 = 0;
+    this->f0x310_64 = 0;
+    this->f0x318_64 = 0;
+    this->f0x320_32 = 0;
+    this->f0x324_16 = 0;
+    return this;
+}

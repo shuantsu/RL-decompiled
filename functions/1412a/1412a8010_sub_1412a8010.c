@@ -1,0 +1,75 @@
+/* sub_1412a8010 @ 0x1412a8010
+ * 198 bytes, 11 blocks, 56 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1412a8020 __chkstk
+ *   0x1412a805b sub_14126f2d0
+ *   0x1412a8068 sub_1412147b0
+ *   0x1412a8082 sub_1412932f0
+ *   0x1412a8092 sub_141213fa0
+ *   0x1412a80a0 sub_141214310
+ *   0x1412a80a8 sub_14126f020
+ * structure: 6 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * interface:
+ *   signature: i32@rax sub_1412a8010(i64 a0@rcx)  [parameters at least these (a call without a summary may also read r9, xmm0, xmm1, xmm2, xmm3); result likely]
+ *   summary: reads {rcx, r9, r10, r11, r14, r15, xmm0, xmm1, xmm2, xmm3, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ * structure group: struct s_141239230_0 (likely: the first parameter of 5 functions, structs.tsv)
+ */
+struct s_1412a8010_0 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[8];
+    uint64_t f0x8_64;
+    uint8_t _pad_0x10[8];
+    uint64_t f0x18_64;
+    uint8_t _pad_0x20[72];
+    uint64_t f0x68_64; /* struct s_141213fa0_1 * */
+    uint64_t f0x70_64; /* struct s_141214c70_1 * */
+    uint8_t _pad_0x78[48];
+    uint64_t f0xa8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1412a8010_0) == 176, "");
+
+struct s_14126efa0_0; /* likely: accessed elsewhere (types.h) */
+
+struct s_141213fa0_0; /* likely: accessed elsewhere (types.h) */
+
+struct s_141214c70_1; /* likely: accessed elsewhere (types.h) */
+
+struct s_141213fa0_1; /* likely: accessed elsewhere (types.h) */
+
+// 0x1412a8010 sub_1412a8010 (198 bytes)
+// likely: the result (heuristic)
+int32_t sub_1412a8010(struct s_1412a8010_0 *a1)
+{
+    struct s_14126efa0_0 *v1;
+    struct s_141213fa0_0 *v2;
+    uint32_t v3;
+
+    __chkstk();
+    if (a1->f0x8_64 == 0 || a1->f0x18_64 == 0) {
+        return 0;
+    }
+    if (a1->f0x70_64 == 0) {
+        return 0;
+    }
+    if (a1->f0x68_64 == 0) {
+        return 0;
+    }
+    v1 = (struct s_14126efa0_0 *)sub_14126f2d0(a1->f0xa8_64);
+    if (v1 == NULL) {
+        v2 = NULL;
+        v3 = 0;
+    } else {
+        v2 = (struct s_141213fa0_0 *)sub_1412147b0();
+        if (v2 == NULL) {
+            v3 = 0;
+        } else if ((uint32_t)sub_1412932f0(v1, a1, a1->f0x70_64, v2) == 0) {
+            v3 = 0;
+        } else {
+            v3 = (uint32_t)sub_141213fa0(v2, a1->f0x68_64) == 0;
+        }
+    }
+    sub_141214310(v2);
+    sub_14126f020(v1);
+    return v3;
+}

@@ -1,0 +1,27 @@
+/* class_141c9ac98::vf8_off616 @ 0x140796170
+ * name: class_141c9ac98::vf8_off616 (vtable); C name class_141c9ac98__vf8_off616
+ * 31 bytes, 1 blocks, 10 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x14079617e (indirect)
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * class: class_141c9ac98 (slot 8 of its table at +0x268, overrides virtual unsigned char* AK::WriteBytesCount::Bytes(void) const)
+ * vtable slots:
+ *   slot 8 of 0x141c9b330 vtable_141c9b330 [code]
+ * interface:
+ *   signature: i8@rax class_141c9ac98__vf8_off616(i64 a0@rcx)  [parameters at least these (an indirect call may also read rdx, r8, r9, xmm0, xmm1, xmm2, xmm3); result likely]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141c99ce0; /* likely: a class, its layout is in types.h */
+
+// 0x140796170 class_141c9ac98__vf8_off616 (31 bytes)
+// likely: the result (heuristic)
+int8_t class_141c9ac98__vf8_off616(struct class_141c99ce0 *this)
+{
+    void *v1;
+    bool v2;
+
+    v1 = (void *)this - 616;
+    v2 = (uint32_t)VCALL(v1, 14)(v1) /* likely */ == 0;
+    return v2;
+}

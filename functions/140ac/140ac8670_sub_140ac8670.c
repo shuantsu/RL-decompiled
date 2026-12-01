@@ -1,0 +1,133 @@
+/* sub_140ac8670 @ 0x140ac8670
+ * 465 bytes, 22 blocks, 115 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x140ac86a3 sub_140656e30
+ *   0x140ac86af sub_14065ad30
+ *   0x140ac86da sub_1403b9410
+ *   0x140ac86fa sub_140656e30
+ *   0x140ac8706 sub_14065ad30
+ *   0x140ac8764 sub_140656e30
+ *   0x140ac8770 sub_14065ad30
+ *   0x140ac87df (indirect)
+ *   0x140ac8807 (indirect)
+ * structure: 14 ifs, 0 switches, 4 loops, 2 gotos, 2 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private; P5 1 loads from read-only memory folded
+ * strings:
+ *   0x141a68398 u"Engine"
+ * globals:
+ *   0x1423b8e68 g_1423b8e68 read 8
+ *   0x1424fb610 g_1424fb610 read|write 8
+ * class: one body in the slots of unrelated classes (identical code; owner ambiguous): class_141d33298 slot 84, class_141d3b838 slot 84, class_141d3c598 slot 84
+ * vtable slots:
+ *   slot 84 of 0x141d33298 vtable_141d33298 [code]
+ *   slot 84 of 0x141d3b838 vtable_141d3b838 [code]
+ *   slot 84 of 0x141d3c598 vtable_141d3c598 [code]
+ * interface:
+ *   signature: void sub_140ac8670(i64 a0@rcx)  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, r8, r9, xmm0, xmm1, xmm2, xmm3, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_140ac8670_0 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[144];
+    uint64_t f0x90_64; /* struct s_140ac8670_32 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140ac8670_0) == 152, "");
+
+struct s_1403b9410_0; /* likely: accessed elsewhere (types.h) */
+
+struct class_141b5e8a8; /* likely: a class, its layout is in types.h */
+
+struct s_140ac8670_32 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[80];
+    uint64_t f0x50_64; /* struct s_140ac8670_33 * */
+    uint8_t _pad_0x58[24];
+    uint64_t f0x70_64; /* pointer */
+    uint32_t f0x78_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140ac8670_32) == 124, "");
+
+struct s_140ac8670_33 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[128];
+    uint64_t f0x80_64; /* struct s_140ac8670_33 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140ac8670_33) == 136, "");
+
+// 0x140ac8670 sub_140ac8670 (465 bytes)
+// likely: that there is no result (heuristic)
+void sub_140ac8670(struct s_140ac8670_0 *a1)
+{
+    uint64_t v1, v9, v11;
+    struct s_1403b9410_0 *v2;
+    struct s_140ac8670_32 *v3;
+    void *v4, *v6;
+    struct s_140ac8670_33 *v5, *v7;
+    uint32_t v8, v10;
+    int32_t v12, v13;
+
+    v1 = *(uint64_u *)&g_1423b8e68;
+    v2 = *(ptr_u *)&g_1424fb610;
+    if (v2 == NULL) {
+        *(uint64_u *)&g_1424fb610 = sub_140656e30(u"Engine");
+        sub_14065ad30();
+        v2 = *(ptr_u *)&g_1424fb610;
+    }
+    v3 = (struct s_140ac8670_32 *)sub_1403b9410(v2, a1, 0, 0, 0, v1, 0, 0);
+    if (v3 == NULL) {
+        a1->f0x90_64 = 0;
+        return;
+    }
+    v4 = *(ptr_u *)&g_1424fb610;
+    if (v4 == NULL) {
+        *(uint64_u *)&g_1424fb610 = sub_140656e30(u"Engine");
+        sub_14065ad30();
+        v4 = *(ptr_u *)&g_1424fb610;
+        if (v4 == NULL) goto L_b10;
+    }
+    v5 = (struct s_140ac8670_33 *)v3->f0x50_64;
+    if (v5 == NULL) {
+        a1->f0x90_64 = 0;
+        return;
+    }
+    while (v5 != v4) {
+        v5 = (struct s_140ac8670_33 *)v5->f0x80_64;
+        if (v5 == NULL) {
+            a1->f0x90_64 = 0;
+            return;
+        }
+    }
+L_b10:
+    a1->f0x90_64 = (uint64_t)v3;
+    v6 = *(ptr_u *)&g_1424fb610;
+    if (v6 == NULL) {
+        *(uint64_u *)&g_1424fb610 = sub_140656e30(u"Engine");
+        sub_14065ad30();
+        v6 = *(ptr_u *)&g_1424fb610;
+        if (v6 == NULL) goto L_b17;
+    }
+    v7 = (struct s_140ac8670_33 *)v3->f0x50_64;
+    if (v7 == NULL) {
+        return;
+    }
+    while (v7 != v6) {
+        v7 = (struct s_140ac8670_33 *)v7->f0x80_64;
+        if (v7 == NULL) {
+            return;
+        }
+    }
+L_b17:
+    v8 = 0;
+    do {
+        v9 = VCALL(&v3->f0x70_64, 13)((void *)v3 + 112, v_sitof32x4((uint128_t)v8)) /* likely */;
+        v10 = 0;
+        do {
+            v11 = *(uint64_u *)(v3->f0x70_64 + 128);
+            ((fn_t)v11)((void *)v3 + 112, v10, (uint32_t)v9, v11) /* likely */;
+            v12 = v10 + 1;
+            v10 = v12;
+        } while ((int32_t)v10 < 3);
+        v13 = v8 + 1;
+        v8 = v13;
+    } while ((int32_t)v8 < 2);
+    v3->f0x78_32 = v3->f0x78_32 | 2;
+    return;
+}

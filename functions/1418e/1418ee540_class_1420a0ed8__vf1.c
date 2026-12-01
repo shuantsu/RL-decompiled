@@ -1,0 +1,43 @@
+/* class_1420a0ed8::vf1 @ 0x1418ee540
+ * name: class_1420a0ed8::vf1 (vtable); C name class_1420a0ed8__vf1
+ * 77 bytes, 3 blocks, 20 instructions; found by Pointer (Medium confidence); state ok
+ * tail calls:
+ *   class_1420a2fe8::vf1
+ *   class_1420a2fe8::vf1
+ * structure: 1 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * class: class_1420a0ed8 (slot 1, overrides class_1420a2fe8::vf1) [likely]
+ * vtable slots:
+ *   slot 1 of 0x1420a0ed8 vtable_1420a0ed8 [code]
+ * interface:
+ *   signature: i8@rax class_1420a0ed8__vf1(i64 a0@rcx, i64 a1@rdx)  [parameters proven; result likely, forwarded from a callee]
+ *   summary: reads {rcx, rdx}; writes {rax, xmm0}; preserves {rcx, rdx, r9, r10, r11, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_1418ee540_1 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[16];
+    uint64_t f0x10_64;
+    uint32_t f0x18_32;
+    uint32_t f0x1c_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1418ee540_1) == 32, "");
+
+struct class_1420a0ed8; /* likely: a class, its layout is in types.h; fields used here: f0x40_64, f0x48_32, f0x4c_32 */
+
+// 0x1418ee540 class_1420a0ed8__vf1 (77 bytes)
+// likely: the result (heuristic)
+int8_t class_1420a0ed8__vf1(struct class_1420a0ed8 *this, struct s_1418ee540_1 *a2)
+{
+    uint32_t v1, v2;
+
+    *(uint128_u *)((void *)this + 48) = *(uint128_u *)a2;
+    this->f0x40_64 = a2->f0x10_64;
+    v1 = a2->f0x1c_32;
+    this->f0x4c_32 = v1 > 8 ? 8 : v1;
+    v2 = a2->f0x18_32;
+    if (v2 != 1) {
+        this->f0x48_32 = (uint32_t)(v2 != 2) + 1;
+        return class_1420a2fe8__vf1();
+    }
+    this->f0x48_32 = 2;
+    return class_1420a2fe8__vf1();
+}

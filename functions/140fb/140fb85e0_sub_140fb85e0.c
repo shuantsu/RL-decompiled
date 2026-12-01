@@ -1,0 +1,45 @@
+/* sub_140fb85e0 @ 0x140fb85e0
+ * 107 bytes, 1 blocks, 26 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x140fb8613 sub_140fb7250
+ * tail calls:
+ *   sub_140fb70f0
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x142517c30 g_142517c30 read 8
+ * interface:
+ *   signature: i32@rax sub_140fb85e0(i64 a0@rcx, i8 a1@rdx, i8 a2@r8, i32 a3@r9)  [parameters at least these (a call without a summary may also read xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3, xmm6, xmm7, xmm8, xmm9, xmm10, xmm11, xmm12, xmm13, xmm14, xmm15, mxcsr, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ * structure group: struct s_140fb70f0_0 (likely: the first parameter of 6 functions, structs.tsv)
+ */
+struct s_140fb85e0_0 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[180];
+    uint32_t f0xb4_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140fb85e0_0) == 184, "");
+
+struct s_140fb7250_0; /* likely: accessed elsewhere (types.h) */
+
+struct s_140fb85e0_32 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[4];
+    uint32_t f0x4_32;
+    uint16_t f0x8_16;
+    uint16_t f0xa_16;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140fb85e0_32) == 12, "");
+
+// 0x140fb85e0 sub_140fb85e0 (107 bytes)
+// likely: the result (heuristic)
+int32_t sub_140fb85e0(struct s_140fb85e0_0 *a1, uint8_t a2, uint8_t a3, uint32_t a4)
+{
+    struct s_140fb85e0_32 *v1;
+
+    v1 = (struct s_140fb85e0_32 *)sub_140fb7250(*(uint64_u *)&g_142517c30, 55, 12);
+    v1->f0x8_16 = a2;
+    v1->f0xa_16 = a3;
+    v1->f0x4_32 = a4;
+    a1->f0xb4_32 = a1->f0xb4_32 - 1;
+    return sub_140fb70f0(a1, 0, 0);
+}

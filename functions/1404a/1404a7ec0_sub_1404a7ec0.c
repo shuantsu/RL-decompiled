@@ -1,0 +1,22 @@
+/* sub_1404a7ec0 @ 0x1404a7ec0
+ * library candidates (likely; the code of each): ??0scoped_lock_read@reader_writer_lock@Concurrency@@QEAA@AEAV12@@Z
+ * 29 bytes, 1 blocks, 10 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1404a7ecf sub_1404bd600
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * interface:
+ *   signature: i64@rax sub_1404a7ec0(i64 a0@rcx, i64 a1@rdx)  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_1404bd600_0; /* likely: accessed elsewhere (types.h) */
+
+// 0x1404a7ec0 sub_1404a7ec0 (29 bytes)
+// likely: the result (heuristic)
+void *sub_1404a7ec0(void *a1, struct s_1404bd600_0 *a2)
+{
+    *(ptr_u *)a1 = a2;
+    sub_1404bd600(a2);
+    return a1;
+}

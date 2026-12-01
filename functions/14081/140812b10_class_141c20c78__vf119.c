@@ -1,0 +1,34 @@
+/* class_141c20c78::vf119 @ 0x140812b10
+ * name: class_141c20c78::vf119 (vtable); C name class_141c20c78__vf119
+ * 56 bytes, 3 blocks, 14 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x140812b19 class_141b7eaa0::vf119
+ *   0x140812b31 sub_140945f60
+ * tail calls:
+ *   (through a pointer)
+ * structure: 1 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x1424ffc98 g_1424ffc98 read 8
+ * class: class_141c20c78 (slot 119, overrides class_141c20438::vf119) [likely]
+ * vtable slots:
+ *   slot 119 of 0x141c20c78 vtable_141c20c78 [code]
+ * interface:
+ *   signature: void class_141c20c78__vf119(i64 a0@rcx)  [parameters at least these (a call without a summary may also read xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, xmm0, xmm1, xmm2, xmm3, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141c20c78; /* likely: a class, its layout is in types.h; fields used here: f0xf8_8 */
+
+struct s_140945f60_0; /* likely: accessed elsewhere (types.h) */
+
+// 0x140812b10 class_141c20c78__vf119 (56 bytes)
+// likely: that there is no result (heuristic)
+void class_141c20c78__vf119(struct class_141c20c78 *this)
+{
+    class_141b7eaa0__vf119((struct class_141b7eaa0 *)this);
+    if ((this->f0xf8_8 & 0x10) == 0) {
+        sub_140945f60(*(uint64_u *)&g_1424ffc98, this);
+    }
+    this->vt->vf265_DumpTempAllocsToFile(this) /* likely */; return;
+}

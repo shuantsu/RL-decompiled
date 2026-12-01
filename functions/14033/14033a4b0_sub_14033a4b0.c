@@ -1,0 +1,41 @@
+/* sub_14033a4b0 @ 0x14033a4b0
+ * 108 bytes, 4 blocks, 28 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x14033a4ba sub_1403477b0
+ *   0x14033a4c9 sub_1403478d0
+ *   0x14033a4e5 sub_14030ec60
+ *   0x14033a4ee sub_1403ab660
+ *   0x14033a4fb sub_14030ec60
+ *   0x14033a50b (indirect)
+ * structure: 2 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x1423de420 g_1423de420 read 8
+ * interface:
+ *   signature: void sub_14033a4b0()  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141b5e8a8; /* likely: a class, its layout is in types.h; fields used here: f0x50_64, f0x80_64, f0x1f0_64 */
+
+// 0x14033a4b0 sub_14033a4b0 (108 bytes)
+// likely: that there is no result (heuristic)
+void sub_14033a4b0(void)
+{
+    uint64_t v1, v3, v4;
+    struct class_141b5e8a8 *v2;
+
+    v1 = sub_1403477b0();
+    v2 = *(ptr_u *)&g_1423de420;
+    v3 = sub_1403478d0();
+    v2->f0x80_64 = v3 != (uint64_t)v2 ? v3 : 0;
+    v2->f0x1f0_64 = v1;
+    v2->f0x50_64 = sub_14030ec60();
+    if ((uint32_t)sub_1403ab660() != 0) {
+        v4 = v2->f0x50_64;
+        if (v4 == sub_14030ec60()) {
+            v2->vt->vf35(v2) /* likely */;
+        }
+    }
+    return;
+}

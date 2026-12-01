@@ -1,0 +1,44 @@
+/* class_14201e688::class_14201e688 @ 0x1414d3420
+ * name: class_14201e688::class_14201e688 (vtable); C name class_14201e688__ctor
+ * 122 bytes, 1 blocks, 28 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1414d3435 class_14201a758::class_14201a758 (7)
+ *   0x1414d345b sub_141374390
+ *   0x1414d346c sub_1414fd840
+ *   0x1414d3483 (indirect)
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x14201e688 g_14201e688 stored
+ *   0x14201e6d0 g_14201e6d0 stored
+ * constructor candidate of class_14201e688 [likely: installs, returns-this]
+ * interface:
+ *   signature: i64@rax class_14201e688__ctor(i64 a0@rcx, i64 a1@rdx)  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_1414d3420_1 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[232];
+    uint64_t f0xe8_64; /* struct s_1414fd840_0 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_1414d3420_1) == 240, "");
+
+struct class_14201e688; /* likely: a class, its layout is in types.h; fields used here: f0x20_64, f0x68_64 */
+
+struct s_1414fd840_0; /* likely: accessed elsewhere (types.h) */
+
+// 0x1414d3420 class_14201e688__ctor (122 bytes)
+// likely: the result (heuristic)
+struct class_14201e688 *class_14201e688__ctor(struct class_14201e688 *this, struct s_1414d3420_1 *a2)
+{
+    uint64_t v1;
+
+    class_14201a758__ctor_7((struct class_14201a758 *)this, a2);
+    this->f0x68_64 = 0;
+    this->vt = (void *)&g_14201e688;
+    this->f0x20_64 = (uint64_t)&g_14201e6d0;
+    sub_141374390((void *)this + 112);
+    v1 = sub_1414fd840(a2->f0xe8_64, 4);
+    VCALL(&this->f0x20_64, 13)((void *)this + 32, (void *)a2 + 232, v1) /* likely */;
+    return this;
+}

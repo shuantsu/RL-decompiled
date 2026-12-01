@@ -1,0 +1,29 @@
+/* sub_1409d6fe0 @ 0x1409d6fe0
+ * 154 bytes, 3 blocks, 35 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1409d6fee sub_14038f5c0
+ *   0x1409d7066 class_141b5e8a8::class_141b5e8a8
+ * structure: 1 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * strings:
+ *   0x141b8c778 u"Game"
+ *   0x141d0722a u"UIDataStore_GameResource"
+ * interface:
+ *   signature: i64@rax sub_1409d6fe0(i64 a0@rcx)  [parameters at least these (a call without a summary may also read r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee]
+ *   summary: reads {rcx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141b5e8a8; /* likely: a class, its layout is in types.h */
+
+// 0x1409d6fe0 sub_1409d6fe0 (154 bytes)
+// likely: the result (heuristic)
+struct class_141b5e8a8 *sub_1409d6fe0(uint64_t a1)
+{
+    struct class_141b5e8a8 *v1;
+
+    v1 = (struct class_141b5e8a8 *)sub_14038f5c0(952) /* likely */;
+    if (v1 == NULL) {
+        return NULL;
+    }
+    return (struct class_141b5e8a8 *)class_141b5e8a8__ctor(v1, 0, 264, 12, 0, u"UIDataStore_GameResource", a1, u"Game", 0x408408400004000, class_141d0c040__ctor_2, AK__TempAlloc__DumpTempAllocsToFile, AK__TempAlloc__DumpTempAllocsToFile);
+}

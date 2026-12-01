@@ -1,0 +1,18 @@
+/* sub_1419c7650 @ 0x1419c7650
+ * 22 bytes, 1 blocks, 7 instructions; found by UnwindHint (High confidence); state ok
+ * funclet: unwind action (destroys objects of the parent's frame) of sub_1405a3740; the exception handler calls it with that function's frame in rdx
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * globals:
+ *   0x1424f8ad8 g_1424f8ad8 read|write 4
+ * interface:
+ *   signature: void sub_1419c7650()  [parameters proven; result likely, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {}; writes {rax}; preserves {rcx, rdx, r8, r9, r10, r11, xmm0, xmm1, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+// 0x1419c7650 sub_1419c7650 (22 bytes)
+// likely: that there is no result (heuristic)
+void sub_1419c7650(void)
+{
+    *(uint32_u *)&g_1424f8ad8 = *(uint32_u *)&g_1424f8ad8 & 0xfffffffe;
+    return;
+}

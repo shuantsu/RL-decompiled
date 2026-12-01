@@ -1,0 +1,83 @@
+/* sub_14094f870 @ 0x14094f870
+ * 294 bytes, 13 blocks, 75 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x14094f89c (indirect)
+ *   0x14094f8b8 sub_140324f30
+ *   0x14094f8e8 sub_140324c10
+ *   0x14094f90b memcpy (import)
+ *   0x14094f91b sub_1403c4d50
+ *   0x14094f94c sub_140396550
+ *   0x14094f961 sub_140324820
+ *   0x14094f97a sub_140324820
+ * structure: 5 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * strings:
+ *   0x141a8a6b0 u"<uninitialized>"
+ *   0x141cea278 u"Open %s %s %s"
+ * globals:
+ *   0x141a682c0 g_141a682c0 addr
+ *   0x1422b1420 g_1422b1420 read 8
+ * interface:
+ *   signature: void sub_14094f870(i64 a0@rcx, i64 a1@rdx)  [parameters at least these (an indirect call may also read xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct s_14094f870_32 { /* likely: the fields this function accesses */
+    uint64_t f0x0_64;
+    uint32_t f0x8_32;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14094f870_32) == 12, "");
+
+struct s_140396550_0; /* likely: accessed elsewhere (types.h) */
+
+// 0x14094f870 sub_14094f870 (294 bytes)
+// likely: that there is no result (heuristic)
+void sub_14094f870(void *a1, void *a2)
+{
+    struct s_14094f870_32 *v1;
+    uint64_t v2, v3, v5, v7, v8;
+    uint32_t v4;
+    int32_t v6;
+    uint64_t local_38;
+    uint8_t local_30[8];
+    uint64_t local_28;
+    uint64_t local_20;
+
+    v1 = (struct s_14094f870_32 *)VCALL(a2, 79)(a2, &local_28, 1) /* likely */;
+    if (v1->f0x8_32 == 0) {
+        v2 = (uint64_t)&g_141a682c0;
+    } else {
+        v2 = v1->f0x0_64;
+    }
+    v3 = sub_140324f30();
+    if (*(uint32_u *)(a1 - 40) != -1) {
+        sub_1403c4d50(a1 - 24, &local_38);
+        v4 = *(uint32_u *)local_30;
+    } else {
+        local_38 = 0;
+        *(uint32_u *)local_30 = 16;
+        *(uint32_u *)&local_30[4] = 16;
+        v5 = sub_140324c10(0, 32, 8) /* likely */;
+        local_38 = v5;
+        v6 = *(uint32_u *)local_30;
+        if (v6 == 0) {
+            v4 = v6;
+        } else {
+            memcpy(v5, u"<uninitialized>", (int64_t)v6 << 1) /* likely */;
+            v4 = *(uint32_u *)local_30;
+        }
+    }
+    sub_140396550(*(uint64_u *)&g_1422b1420, 787, u"Open %s %s %s", v4 != 0 ? local_38 : (uint64_t)&g_141a682c0, v3, v2) /* likely */;
+    *(uint64_u *)local_30 = 0;
+    v7 = local_38;
+    if (v7 != 0) {
+        sub_140324820(v7) /* likely */;
+        local_38 = 0;
+    }
+    local_20 = 0;
+    v8 = local_28;
+    if (v8 != 0) {
+        sub_140324820(v8) /* likely */;
+    }
+    return;
+}

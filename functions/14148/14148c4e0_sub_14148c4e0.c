@@ -1,0 +1,85 @@
+/* sub_14148c4e0 @ 0x14148c4e0
+ * 197 bytes, 1 blocks, 42 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x14148c536 sub_14144e030
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * interface:
+ *   signature: i64@rax sub_14148c4e0(i64 a0@rcx, i64 a1@rdx, i64 a2@r8)  [parameters proven; result likely]
+ *   summary: reads {rcx, rdx, r8}; writes {rax}; preserves {xmm0, xmm1, xmm2, xmm3, xmm4, xmm5, ymm0h, ymm1h, ymm2h, ymm3h, ymm4h, ymm5h, ymm6h, ymm7h, ymm8h, ymm9h, ymm10h, ymm11h, ymm12h, ymm13h, ymm14h, ymm15h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw, avx512}
+ * body: C (types and helpers: fd_prelude.h)
+ * structure group: struct s_14148c4e0_0 (likely: the first parameter of 6 functions, structs.tsv; constructor-like: it only stores to the structure and returns it)
+ */
+struct s_14144e030_1; /* likely: accessed elsewhere (types.h) */
+
+struct s_14148c4e0_0 { /* likely: the fields this function accesses */
+    uint64_t f0x0_64;
+    uint64_t f0x8_64;
+    uint64_t f0x10_64;
+    uint64_t f0x18_64;
+    uint32_t f0x20_32;
+    uint8_t _pad_0x24[4];
+    uint64_t f0x28_64;
+    uint64_t f0x30_64;
+    uint64_t f0x38_64;
+    uint64_t f0x40_64;
+    uint64_t f0x48_64;
+    uint64_t f0x50_64; /* struct s_14144e030_1 * */
+    uint64_t f0x58_64;
+    uint64_t f0x60_64;
+    uint64_t f0x68_64;
+    uint8_t _pad_0x70[64];
+    uint64_t f0xb0_64;
+    uint64_t f0xb8_64;
+    uint16_t f0xc0_16;
+    uint8_t _pad_0xc2[6];
+    uint64_t f0xc8_64;
+    uint32_t f0xd0_32;
+    uint8_t _pad_0xd4[4];
+    uint64_t f0xd8_64;
+    uint64_t f0xe0_64;
+    uint64_t f0xe8_64;
+    uint32_t f0xf0_32;
+    uint8_t _pad_0xf4[4];
+    uint64_t f0xf8_64;
+    uint32_t f0x100_32;
+    uint16_t f0x104_16;
+    uint8_t _pad_0x106[2];
+    uint64_t f0x108_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_14148c4e0_0) == 272, "");
+
+// 0x14148c4e0 sub_14148c4e0 (197 bytes)
+// likely: the result (heuristic)
+struct s_14148c4e0_0 *sub_14148c4e0(struct s_14148c4e0_0 *a1, uint64_t a2, struct s_14144e030_1 *a3)
+{
+    a1->f0x0_64 = 0;
+    a1->f0x8_64 = 0;
+    a1->f0x10_64 = 0;
+    a1->f0x18_64 = 0;
+    a1->f0x20_32 = 0;
+    a1->f0x28_64 = 0;
+    a1->f0x48_64 = a2;
+    a1->f0x30_64 = 0xffffffffffffffff;
+    a1->f0x38_64 = 0;
+    a1->f0x40_64 = 0;
+    a1->f0x50_64 = (uint64_t)a3;
+    a1->f0x58_64 = 0;
+    a1->f0x60_64 = 0;
+    a1->f0x68_64 = 0;
+    sub_14144e030((void *)a1 + 112, a3, 0);
+    a1->f0xb0_64 = 0;
+    a1->f0xb8_64 = 0;
+    a1->f0xc0_16 = 0;
+    a1->f0xc8_64 = 0;
+    a1->f0xd0_32 = 0;
+    a1->f0xd8_64 = 0;
+    a1->f0xe0_64 = 0;
+    a1->f0xe8_64 = 0;
+    a1->f0xf0_32 = 0;
+    a1->f0xf8_64 = 0;
+    a1->f0x100_32 = 0x3f800000;
+    a1->f0x104_16 = 0;
+    a1->f0x108_64 = 0;
+    return a1;
+}

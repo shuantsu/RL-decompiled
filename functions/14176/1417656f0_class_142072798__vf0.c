@@ -1,0 +1,46 @@
+/* class_142072798::vf0 @ 0x1417656f0
+ * name: class_142072798::vf0 (vtable); C name class_142072798__vf0
+ * 125 bytes, 7 blocks, 35 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x141765726 (indirect)
+ *   0x14176574b (indirect)
+ *   0x141765759 void AK::TempAlloc::DumpTempAllocsToFile(enum AK::TempAlloc::Type, wchar_t const*)
+ * structure: 3 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x142072798 g_142072798 stored
+ *   0x1425578d0 g_1425578d0 read 8
+ * class: class_142072798 (slot 0, introduced)
+ * vtable slots:
+ *   slot 0 of 0x142072798 vtable_142072798 [code]
+ * interface:
+ *   signature: i64@rax class_142072798__vf0(i64 a0@rcx, i8 a1@rdx, i64 a2@r8 (likely), i64 a3@r9 (likely))  [parameters likely, at least these (an indirect call may also read xmm0, xmm1, xmm2, xmm3); result likely]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_142072798; /* likely: a class, its layout is in types.h; fields used here: f0x70_64 */
+
+// 0x1417656f0 class_142072798__vf0 (125 bytes)
+// likely: the result; parameter a3, a4 (heuristic)
+struct class_142072798 *class_142072798__vf0(struct class_142072798 *this, uint8_t a2, uint64_t a3, uint64_t a4)
+{
+    uint64_t v1;
+    void *v2, *v3;
+
+    this->vt = (void *)&g_142072798;
+    v1 = this->f0x70_64;
+    if (v1 != 0) {
+        v2 = *(ptr_u *)&g_1425578d0;
+        VCALL(v2, 5)(v2, v1, a3, a4, 0xfffffffffffffffe) /* likely */;
+        this->f0x70_64 = 0;
+    }
+    if ((a2 & 1) != 0) {
+        if ((a2 & 4) != 0) {
+            AK__TempAlloc__DumpTempAllocsToFile();
+        } else {
+            v3 = *(ptr_u *)&g_1425578d0;
+            VCALL(v3, 5)(v3, this) /* likely */;
+        }
+    }
+    return this;
+}

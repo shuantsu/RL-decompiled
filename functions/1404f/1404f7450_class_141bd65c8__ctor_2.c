@@ -1,0 +1,63 @@
+/* class_141bd65c8::class_141bd65c8 (2) @ 0x1404f7450
+ * name: class_141bd65c8::class_141bd65c8 (2) (vtable); C name class_141bd65c8__ctor_2
+ * 200 bytes, 9 blocks, 41 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x1404f7475 sub_1403a8120
+ *   0x1404f748f sub_140324820
+ *   0x1404f74ae sub_140324820
+ *   0x1404f74cd sub_140324820
+ *   0x1404f74ec sub_140324820
+ * tail calls:
+ *   class_141bd6178::class_141bd6178 (2)
+ * structure: 4 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * globals:
+ *   0x141b7b080 g_141b7b080 stored
+ *   0x141bd65c8 g_141bd65c8 stored
+ *   0x141bd6a20 g_141bd6a20 stored
+ * constructor candidate of class_141bd65c8 [likely: installs]
+ * interface:
+ *   signature: void class_141bd65c8__ctor_2(i64 a0@rcx)  [parameters at least these (a call without a summary may also read rdx, r8, r9, xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, r8, r9, xmm0, xmm1, xmm2, xmm3}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141bd65c8; /* likely: a class, its layout is in types.h; fields used here: f0x320_64, f0x328_64, f0x330_64, f0x338_64, f0x340_64, f0x348_64, f0x350_64, f0x358_64 */
+
+// 0x1404f7450 class_141bd65c8__ctor_2 (200 bytes)
+// likely: that there is no result (heuristic)
+void class_141bd65c8__ctor_2(struct class_141bd65c8 *this)
+{
+    void *v1;
+    uint64_t v2, v3, v4, v5;
+
+    this->vt = (void *)&g_141bd65c8;
+    v1 = (void *)this + 792;
+    *(ptr_u *)v1 = (void *)&g_141bd6a20;
+    sub_1403a8120(this);
+    this->f0x358_64 = 0;
+    v2 = this->f0x350_64;
+    if (v2 != 0) {
+        sub_140324820(v2) /* likely */;
+        this->f0x350_64 = 0;
+    }
+    this->f0x348_64 = 0;
+    v3 = this->f0x340_64;
+    if (v3 != 0) {
+        sub_140324820(v3) /* likely */;
+        this->f0x340_64 = 0;
+    }
+    this->f0x338_64 = 0;
+    v4 = this->f0x330_64;
+    if (v4 != 0) {
+        sub_140324820(v4) /* likely */;
+        this->f0x330_64 = 0;
+    }
+    this->f0x328_64 = 0;
+    v5 = this->f0x320_64;
+    if (v5 != 0) {
+        sub_140324820(v5) /* likely */;
+        this->f0x320_64 = 0;
+    }
+    *(ptr_u *)v1 = (void *)&g_141b7b080;
+    class_141bd6178__ctor_2((struct class_141bd6178 *)this); return;
+}

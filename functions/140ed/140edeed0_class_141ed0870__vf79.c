@@ -1,0 +1,36 @@
+/* class_141ed0870::vf79 @ 0x140edeed0
+ * name: class_141ed0870::vf79 (vtable); C name class_141ed0870__vf79
+ * 38 bytes, 1 blocks, 11 instructions; found by UnwindHint (High confidence); state ok
+ * calls:
+ *   0x140edeee4 sub_140eec430
+ * structure: 0 ifs, 0 switches, 0 loops, 0 gotos, 0 labels
+ * premises: P4/P8(a) calls keep the frame; P8(b) saved-register slots are private
+ * class: class_141ed0870 (slot 79, overrides void AK::TempAlloc::DumpTempAllocsToFile(enum AK::TempAlloc::Type, wchar_t const*)) [likely]
+ * vtable slots:
+ *   slot 79 of 0x141ed0870 vtable_141ed0870 [code]
+ * interface:
+ *   signature: void class_141ed0870__vf79(i64 a0@rcx, i64 a1@rdx)  [parameters at least these (a call without a summary may also read xmm0, xmm1, xmm2, xmm3); result likely, forwarded from a callee, rax holds a value at every return that nothing sets for a caller and no known caller reads]
+ *   summary: reads {rcx, rdx, xmm0, xmm1, xmm2, xmm3, gs_base}; writes {rax, xmm0, ymm0h, fpr0, fpr1, fpr2, fpr3, fpr4, fpr5, fpr6, fpr7, fpsw, fptw}; preserves {}
+ * body: C (types and helpers: fd_prelude.h)
+ */
+struct class_141ed0870; /* likely: a class, its layout is in types.h; fields used here: f0x90_64 */
+
+struct s_140edeed0_1 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[112];
+    uint64_t f0x70_64; /* struct s_140edeed0_32 * */
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140edeed0_1) == 120, "");
+
+struct s_140edeed0_32 { /* likely: the fields this function accesses */
+    uint8_t _pad_0x0[8];
+    uint64_t f0x8_64;
+} __attribute__((packed));
+_Static_assert(sizeof(struct s_140edeed0_32) == 16, "");
+
+// 0x140edeed0 class_141ed0870__vf79 (38 bytes)
+// likely: that there is no result (heuristic)
+void class_141ed0870__vf79(struct class_141ed0870 *this, struct s_140edeed0_1 *a2)
+{
+    this->f0x90_64 = sub_140eec430(*(uint64_u *)(a2->f0x70_64 + 8), this);
+    return;
+}
